@@ -45,17 +45,16 @@
     <!-- Navigation -->
     <nav :class="scrolled ? 'bg-white/95 backdrop-blur-md border-b border-gray-100 py-4 shadow-sm' : 'bg-transparent py-6'"
          class="fixed top-0 w-full z-50 transition-all duration-500">
-        <div class="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
-            <!-- Logo -->
-            <div class="flex items-center gap-2.5 cursor-pointer group">
-                <div class="w-7 h-7">
-                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
-                        <path d="M10 80L50 10L90 80H70L50 45L30 80H10Z" fill="#111827" />
-                        <path d="M50 45L70 80H90C90 80 100 60 80 45L50 45Z" fill="#5AC1C8" />
-                    </svg>
-                </div>
-                <span class="text-xl font-bold tracking-tighter text-black uppercase">amepay</span>
-            </div>
+      <div class="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
+    <!-- Logo -->
+    <div class="flex items-center gap-2.5 cursor-pointer group">
+        <img 
+            src="/mnt/user-data/uploads/AME_Pay_Logo.png" 
+            alt="AME Pay Logo" 
+            class="h-8 w-auto object-contain"
+        />
+    </div>
+</div>
 
             <!-- Desktop Nav -->
             <div class="hidden md:flex items-center gap-10">
